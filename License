@@ -1,0 +1,51 @@
+SpectraHub Software Distribution License
+Copyright (c) 2026 SpectraLabGames. All rights reserved.
+
+This license governs your download, installation, and use of the compiled
+binaries, installers, archives, artwork, icons, and related files
+("Software") distributed through the official SpectraHub-Releases repository
+and official SpectraLabGames channels.
+
+1. GRANT OF LICENSE
+SpectraLabGames grants you a personal, limited, non-exclusive,
+non-transferable, revocable license to download, install, and run
+unmodified official copies of the Software solely for your personal,
+non-commercial use in connection with SpectraLabGames products and services.
+
+2. RESTRICTIONS
+Unless explicitly authorized in writing by SpectraLabGames, you may NOT:
+  a) modify, patch, decompile, disassemble, or reverse engineer the Software,
+     except to the extent expressly permitted by applicable law;
+  b) redistribute, mirror, repackage, sell, rent, lease, sublicense, or
+     commercially exploit the Software or its assets;
+  c) remove, obscure, or alter any copyright, trademark, or proprietary
+     notices contained in the Software;
+  d) impersonate official SpectraLabGames builds or distribute altered
+     installers or archives under the SpectraHub or SpectraLabGames name.
+
+3. OWNERSHIP & TRADEMARKS
+All title, ownership rights, and intellectual property rights in and to the
+Software, including the names and logos "SpectraLabGames", "SpectraHub",
+and "VoxelEvolution", remain the exclusive property of SpectraLabGames.
+
+4. THIRD-PARTY COMPONENTS
+The Software bundles third-party open-source runtime and UI libraries
+(including components of .NET, Avalonia UI, and SkiaSharp). Those components
+remain governed by their respective open-source licenses, which are not
+restricted by this agreement.
+
+5. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+IN NO EVENT SHALL SPECTRALABGAMES BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE,
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+7. CONTACT
+For licensing inquiries or written permissions, contact:
+spectralabgames@gmail.com
+https://spectralabgames.github.io
